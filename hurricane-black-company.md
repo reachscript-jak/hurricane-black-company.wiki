@@ -19,6 +19,7 @@
 - Semantic UI React(コンポーネントライブラリ)
 - Styled Components(CSS in JS)
 - React Router
+- Atomic Designベースで作成
 
 ## back
 - Laravel
